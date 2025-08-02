@@ -5,9 +5,9 @@ Yo, I’m **Saksham Paliwal**, a **DevOps Engineer** from India, making systems 
   <img align="right" alt="GIF" src="https://github.com/Yash-sudo-web/Yash-sudo-web/assets/69838816/5dce168b-e2dc-4762-8321-f0eeda11262d" />
 
 **Talking about Personal Stuff:**
-- 🌱 Kubernetes? I’m learning it, loving it, and soon, owning it
+- 🌱 Kubernetes? I’m learning it, loving it and soon owning it
 - 🤔 Obsessed with DevOps, Cloud tech and anything that screams "tech"!
-- 💼 Got my degree in Computer Science Engineering, specializing in AI & ML(yeah, I'm all about that future tech).
+- 💼 Got my degree in Computer Science Engineering, specializing in AI & ML(yeah, I'm the future of tech).
 - 💬 Wanna chat or need help? I’m your go-to!
 - 📫 Hit me up at sakshampaliwal11@gmail.com if you wanna connect.
 <br />
