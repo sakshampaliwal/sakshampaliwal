@@ -125,7 +125,7 @@ D["08-container-scan"] = frame(grid() + cube +
     style=".laser{animation:lz 3s ease-in-out infinite alternate} @keyframes lz{from{transform:translateY(0)}to{transform:translateY(210px)}} .ok{animation:ok 3s ease-in-out infinite alternate} @keyframes ok{0%,70%{opacity:0}100%{opacity:1}}")
 
 # 9 Firewall: packets approach core, red blocked
-paths = [("M20,60 L230,165",G,0),("M540,70 L330,165",RED,1),("M30,330 L230,215",G,2),("M540,320 L330,215",G,3),("M280,10 L280,120",RED,4),("M280,390 L280,260",G,5)]
+paths = [("M20,60 L230,165",G,0),("M540,70 L330,165",RED,1),("M30,330 L230,215",G,2),("M540,320 L330,215",G,3),("M280,10 L280,120",RED,4),("M280,350 L280,260",G,5)]
 pk=""
 for i,(p,c,k) in enumerate(paths):
     pk += f'<path d="{p}" stroke="{DIM}" stroke-width="2" stroke-dasharray="5 7"/>'
