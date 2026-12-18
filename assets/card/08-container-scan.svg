@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400" viewBox="0 0 560 400" role="img" aria-label="Container image being scanned">
+<title>Container image being scanned</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".6" stop-color="#0d1117"/><stop offset="1" stop-color="#062a1a"/></linearGradient>
+<clipPath id="cl"><rect width="560" height="400" rx="14"/></clipPath><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00FF9C" stop-opacity=".35"/><stop offset="1" stop-color="#00FF9C" stop-opacity="0"/></linearGradient></defs>
+<style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace} .lbl{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:13px;fill:#7d8590;letter-spacing:3px} .g{fill:#00FF9C}.laser{animation:lz 3s ease-in-out infinite alternate} @keyframes lz{from{transform:translateY(0)}to{transform:translateY(210px)}} .ok{animation:ok 3s ease-in-out infinite alternate} @keyframes ok{0%,70%{opacity:0}100%{opacity:1}}</style>
+<rect width="560" height="400" rx="14" fill="url(#bg)"/>
+<g clip-path="url(#cl)"><defs><pattern id="gr" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#14301f"/></pattern></defs><rect width="560" height="400" fill="url(#gr)" opacity=".55"/><g transform="translate(280,195)">
+<path d="M0,-95 L100,-45 V65 L0,115 L-100,65 V-45 Z" fill="#0d1117" stroke="#00FF9C" stroke-width="3"/>
+<path d="M-100,-45 L0,5 L100,-45 M0,5 V115" fill="none" stroke="#00FF9C" stroke-width="3"/>
+<path d="M-70,-10 V80 M-40,5 V95 M70,-10 V80 M40,5 V95" stroke="#2a4a3a" stroke-width="3"/></g><g class="laser"><rect x="140" y="95" width="280" height="2.5" fill="#00FF9C"/><rect x="140" y="97" width="280" height="30" fill="url(#lg)"/></g>
+<g class="ok"><rect x="350" y="70" width="120" height="34" rx="17" fill="#0d1117" stroke="#00FF9C" stroke-width="2"/><text x="410" y="92" text-anchor="middle" class="m" style="font-size:14px;fill:#00FF9C;letter-spacing:2px">✔ CLEAN</text></g>
+<text x="280" y="370" text-anchor="middle" class="lbl">CONTAINER · SCANNED</text></g>
+<rect x=".5" y=".5" width="559" height="399" rx="14" fill="none" stroke="#1f6f4a"/>
+</svg>

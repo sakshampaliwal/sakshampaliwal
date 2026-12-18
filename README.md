@@ -22,7 +22,7 @@
 
 </td>
 <td width="45%" align="center">
-<img width="100%" alt="GIF" src="https://github.com/Yash-sudo-web/Yash-sudo-web/assets/69838816/5dce168b-e2dc-4762-8321-f0eeda11262d" />
+<img width="100%" src="assets/card/09-zero-trust-firewall.svg" alt="Zero-trust boundary: verified traffic allowed, threats blocked" />
 </td>
 </tr>
 </table>
