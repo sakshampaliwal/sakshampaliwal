@@ -1,8 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF9C&height=170&section=header&text=Saksham%20Paliwal&fontColor=E6EDF3&fontSize=44&fontAlignY=38&desc=DevOps%20%C2%B7%20DevSecOps%20%C2%B7%20MLOps%20%C2%B7%20Cloud%20Security&descAlignY=62&descSize=16" width="100%" alt="Saksham Paliwal — DevOps, DevSecOps, MLOps, Cloud Security" />
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF9C&center=true&vCenter=true&width=600&lines=Saksham+Paliwal;DevOps+%C2%B7+DevSecOps+%C2%B7+MLOps;Securing+the+pipeline%2C+end+to+end." alt="Saksham Paliwal — DevOps, DevSecOps and MLOps Engineer" />
-</p>
+<img src="assets/banners/5-zero-trust-mesh.svg" width="100%" alt="Saksham Paliwal — DevOps, DevSecOps, MLOps, Cloud Security" />
 
 <table>
 <tr>
@@ -38,4 +34,4 @@
 <img src="assets/devsecops-stack.svg" alt="Trivy, SonarQube, OWASP ZAP, Kyverno, Argo CD, Helm, MLflow, Kubeflow" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:0D1117&height=90&section=footer" width="100%" alt="" />
+<img src="assets/banners/5-zero-trust-mesh-footer.svg" width="100%" alt="Secure by default, automated by design" />

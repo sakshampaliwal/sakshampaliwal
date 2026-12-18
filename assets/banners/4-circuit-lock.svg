@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Saksham Paliwal — DevOps · DevSecOps · MLOps · Cloud Security">
+<title>Saksham Paliwal — DevOps · DevSecOps · MLOps · Cloud Security</title>
+<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#0f2a1e"/><stop offset=".6" stop-color="#0b1015"/><stop offset="1" stop-color="#06090d"/></radialGradient></defs>
+<style>
+.n{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:56px;fill:#f0f6fc}
+.r{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:20px;fill:#00FF9C}
+.s{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:13px;fill:#7d8590;letter-spacing:5px}
+.tr{fill:none;stroke:#1d3b2c;stroke-width:2}
+.fl{fill:none;stroke:#00FF9C;stroke-width:2.5;stroke-dasharray:24 400;animation:flow 3.2s linear infinite}
+@keyframes flow{from{stroke-dashoffset:424}to{stroke-dashoffset:0}}
+.pad{fill:#0d1117;stroke:#00FF9C;stroke-width:2}
+.lk{animation:glow 2.4s ease-in-out infinite} @keyframes glow{50%{opacity:.6}}
+</style>
+<rect width="1200" height="300" rx="14" fill="url(#bg)"/><path class="tr" d="M0,60 H110 L140,90 H230 L260,110 H300"/><path class="fl" d="M0,60 H110 L140,90 H230 L260,110 H300" style="animation-delay:-0.00s"/><path class="tr" d="M0,150 H210 L240,140 H300"/><path class="fl" d="M0,150 H210 L240,140 H300" style="animation-delay:-0.55s"/><path class="tr" d="M0,240 H100 L130,210 H220 L250,190 H300"/><path class="fl" d="M0,240 H100 L130,210 H220 L250,190 H300" style="animation-delay:-1.10s"/><path class="tr" d="M1200,60 H1090 L1060,90 H970 L940,110 H900"/><path class="fl" d="M1200,60 H1090 L1060,90 H970 L940,110 H900" style="animation-delay:-1.65s"/><path class="tr" d="M1200,150 H990 L960,140 H900"/><path class="fl" d="M1200,150 H990 L960,140 H900" style="animation-delay:-2.20s"/><path class="tr" d="M1200,240 H1100 L1070,210 H980 L950,190 H900"/><path class="fl" d="M1200,240 H1100 L1070,210 H980 L950,190 H900" style="animation-delay:-2.75s"/><circle class="pad" cx="300" cy="110" r="5"/><circle class="pad" cx="300" cy="140" r="5"/><circle class="pad" cx="300" cy="190" r="5"/><circle class="pad" cx="900" cy="110" r="5"/><circle class="pad" cx="900" cy="140" r="5"/><circle class="pad" cx="900" cy="190" r="5"/>
+<g class="lk" transform="translate(600,70)"><rect x="-17" y="-4" width="34" height="28" rx="5" fill="#00FF9C"/><path d="M-10,-4 V-14 A10,10 0 0 1 10,-14 V-4" fill="none" stroke="#00FF9C" stroke-width="5"/><circle cy="8" r="4" fill="#0d1117"/></g>
+<text x="600" y="160" text-anchor="middle" class="n">Saksham Paliwal</text>
+<text x="600" y="198" text-anchor="middle" class="r">DevOps · DevSecOps · MLOps · Cloud Security</text>
+<text x="600" y="246" text-anchor="middle" class="s">SHIFT LEFT · ZERO TRUST · SECURE BY DEFAULT</text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#1f6f4a"/>
+</svg>

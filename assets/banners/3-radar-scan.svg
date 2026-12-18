@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Saksham Paliwal — DevOps · DevSecOps · MLOps · Cloud Security">
+<title>Saksham Paliwal — DevOps · DevSecOps · MLOps · Cloud Security</title>
+<defs><radialGradient id="sw" cx="0" cy="1" r="1"><stop offset="0" stop-color="#00FF9C" stop-opacity=".55"/><stop offset="1" stop-color="#00FF9C" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#03140d"/><stop offset=".45" stop-color="#0d1117"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#14301f" stroke-width="1"/></pattern></defs>
+<style>
+.n{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:58px;fill:#f0f6fc}
+.r{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:20px;fill:#00FF9C}
+.s{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:14px;fill:#8b949e;letter-spacing:3px}
+.st{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:15px;fill:#c9d1d9}
+.k{fill:#00FF9C}
+.sweep{transform-origin:200px 150px;animation:spin 4s linear infinite} @keyframes spin{to{transform:rotate(360deg)}}
+.b{animation:blip 4s ease-out infinite;opacity:0} @keyframes blip{0%{opacity:1}60%{opacity:0}100%{opacity:0}}
+.live{animation:bl 1.2s steps(1) infinite} @keyframes bl{50%{opacity:.2}}
+</style>
+<rect width="1200" height="300" rx="14" fill="url(#bg)"/><rect width="1200" height="300" rx="14" fill="url(#grid)" opacity=".6"/>
+<circle cx="200" cy="150" r="40" fill="none" stroke="#00FF9C" stroke-opacity=".28"/><circle cx="200" cy="150" r="80" fill="none" stroke="#00FF9C" stroke-opacity=".28"/><circle cx="200" cy="150" r="120" fill="none" stroke="#00FF9C" stroke-opacity=".28"/><line x1="80" y1="150" x2="320" y2="150" stroke="#00FF9C" stroke-opacity=".2"/><line x1="200" y1="30" x2="200" y2="270" stroke="#00FF9C" stroke-opacity=".2"/>
+<g class="sweep"><path d="M200,150 L200,30 A120,120 0 0 1 304,90 Z" fill="url(#sw)"/><line x1="200" y1="150" x2="200" y2="30" stroke="#00FF9C" stroke-width="2"/></g>
+<circle class="b" cx="262" cy="104" r="5" fill="#ff5f57" style="animation-delay:.45s"/>
+<circle class="b" cx="150" cy="200" r="5" fill="#00FF9C" style="animation-delay:2.4s"/>
+<circle class="b" cx="236" cy="222" r="4" fill="#00FF9C" style="animation-delay:1.6s"/>
+<circle cx="200" cy="150" r="4" fill="#00FF9C"/>
+<text x="390" y="92" class="s"><tspan class="live" fill="#ff5f57">●</tspan> SECURITY SCAN // ACTIVE</text>
+<text x="388" y="158" class="n">Saksham Paliwal</text>
+<text x="390" y="196" class="r">DevOps · DevSecOps · MLOps · Cloud Security</text>
+<text x="390" y="246" class="st">THREATS <tspan class="k">0</tspan>   ·   POLICIES <tspan class="k">ENFORCED</tspan>   ·   PIPELINE <tspan class="k">SECURE</tspan></text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#1f6f4a"/>
+</svg>
