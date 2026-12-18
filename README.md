@@ -1,91 +1,46 @@
-<h1 align="center">Hi 👋, I'm Saksham Paliwal 🌩️</h1>
-<h3 align="center">DevOps · DevSecOps · MLOps Engineer — Cloud Security, Kubernetes & Multi-Cloud (AWS · GCP · Azure)</h3>
-
 <p align="center">
-  <a href="https://sakshampaliwal.github.io/"><img src="https://img.shields.io/badge/Portfolio-sakshampaliwal.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Saksham Paliwal portfolio" /></a>
-  <a href="https://www.linkedin.com/in/saksham-paliwal/"><img src="https://img.shields.io/badge/LinkedIn-Saksham%20Paliwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Saksham Paliwal on LinkedIn" /></a>
-  <a href="mailto:sakshampaliwal11@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Saksham Paliwal" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF9C&center=true&vCenter=true&width=600&lines=Saksham+Paliwal;DevOps+%C2%B7+DevSecOps+%C2%B7+MLOps;Securing+the+pipeline%2C+end+to+end." alt="Saksham Paliwal — DevOps, DevSecOps and MLOps Engineer" />
 </p>
 
-I'm **Saksham Paliwal**, a **DevOps, DevSecOps and MLOps Engineer** from India. I design and run secure, production-grade platforms: Kubernetes across three clouds, CI/CD pipelines where security is a gate rather than an afterthought, and MLOps pipelines that take AI models from GPU training to production. 🔥
+<img align="right" width="300" alt="GIF" src="https://github.com/Yash-sudo-web/Yash-sudo-web/assets/69838816/5dce168b-e2dc-4762-8321-f0eeda11262d" />
 
-<img align="right" alt="GIF" src="https://github.com/Yash-sudo-web/Yash-sudo-web/assets/69838816/5dce168b-e2dc-4762-8321-f0eeda11262d" />
+```bash
+saksham@secops:~$ whoami
+Saksham Paliwal // DevOps · DevSecOps · MLOps Engineer
 
-### 🛡️ What I do
+saksham@secops:~$ cat focus.log
+[+] Shift-left security: SAST, secrets, IaC & image scans on every commit
+[+] Hardened Kubernetes on AWS · GCP · Azure, policy-as-code
+[+] MLOps pipelines: GPU training → production
+[+] Autoscaling that cut cloud spend by 30%
+```
 
-- **DevSecOps:** security built into every pipeline: SAST, secret scanning, IaC scanning and container image scanning before anything reaches a registry, plus Kubernetes policy enforcement with admission controls.
-- **Cloud & Kubernetes Security:** hardened clusters on EKS, AKS and GKE, network policies with Calico, policy-as-code with Kyverno, least-privilege access and minimal-attack-surface container images.
-- **MLOps:** end-to-end pipelines for GPU-accelerated AI model training, experiment tracking, data versioning and production model deployment.
-- **DevOps & Platform Engineering:** multi-cloud Kubernetes, reusable Helm chart templates, Terraform-driven infrastructure, GitOps with Argo CD, and observability with Prometheus and Grafana.
-- **Cloud Cost & Reliability:** automated GKE node pool scaling that **cut cloud spend by 30%**, alerting on cost and health before it becomes an incident.
-
-### 🚀 Featured work
-
-- 🔐 [**DevSecOps Pipeline with GitOps**](https://github.com/sakshampaliwal/devsecops-pipeline): security-first GitHub Actions pipeline, multi-stage Docker builds, Trivy image scanning before push, Argo CD GitOps deploys to Kubernetes.
-- 🏗️ [**Enterprise CI/CD Pipeline**](https://github.com/sakshampaliwal/Boardgame): Jenkins pipeline with SAST, SonarQube quality gates, Trivy scanning, Nexus artifacts and automated Kubernetes deployment, monitored with Prometheus and Grafana.
-- ☸️ **Kubernetes from Scratch**: multi-node kubeadm cluster on AWS with CRI-O, Calico network policies, Metrics Server and HPA autoscaling.
-
-More on my portfolio 👉 **[sakshampaliwal.github.io](https://sakshampaliwal.github.io/)**
-
-### 🧰 Tech Stack
-
-**Cloud, Containers & IaC**
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,linux,bash,py,go&perline=10" alt="Cloud and DevOps tools" />
-</a>
-
-**CI/CD, GitOps & Observability**
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=jenkins,githubactions,git,github,prometheus,grafana,nginx,java,mysql,postgres&perline=10" alt="CI/CD and observability tools" />
-</a>
-
-**Security (DevSecOps)**
-
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![Semgrep](https://img.shields.io/badge/Semgrep-2E8B57?style=flat-square&logo=semgrep&logoColor=white)
-![Checkov](https://img.shields.io/badge/Checkov-6A1B9A?style=flat-square)
-![GitLeaks](https://img.shields.io/badge/GitLeaks-B22222?style=flat-square)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Kyverno](https://img.shields.io/badge/Kyverno-FF6F00?style=flat-square)
-![Calico](https://img.shields.io/badge/Calico-FB8C00?style=flat-square)
-
-**MLOps**
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=flat-square&logo=kubeflow&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
-![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=flat-square)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-**GitOps & Packaging**
-
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-
-### 🎓 Background
-
-B.Tech in Computer Science with a specialization in **AI & Machine Learning**, which is where my MLOps work started.
-
-### 🌐 Connect with me
-
-- 🌐 Portfolio: [Saksham Paliwal — DevOps, DevSecOps & MLOps Engineer](https://sakshampaliwal.github.io/)
-- 💼 LinkedIn: [Saksham Paliwal on LinkedIn](https://www.linkedin.com/in/saksham-paliwal/)
-- 🐦 X / Twitter: [@sakshampaliwal_](https://twitter.com/sakshampaliwal_)
-- 📫 Email: sakshampaliwal11@gmail.com
-
-<p align="left">
-<a href="https://twitter.com/sakshampaliwal_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sakshampaliwal_" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/saksham-paliwal/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Saksham Paliwal LinkedIn" height="30" width="40" /></a>
-<a href="https://fb.com/saksham.paliwal01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="saksham.paliwal01" height="30" width="40" /></a>
-<a href="https://instagram.com/saksham_paliwal/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saksham_paliwal" height="30" width="40" /></a>
+<p>
+  <a href="https://sakshampaliwal.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=00FF9C" alt="Saksham Paliwal portfolio" /></a>
+  <a href="https://www.linkedin.com/in/saksham-paliwal/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwRkY5QyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="Saksham Paliwal on LinkedIn" /></a>
+  <a href="mailto:sakshampaliwal11@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email Saksham Paliwal" /></a>
+  <a href="https://twitter.com/sakshampaliwal_"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=00FF9C" alt="Saksham Paliwal on X" /></a>
 </p>
 
-### 📊 GitHub Stats
+<br clear="right" />
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshampaliwal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### `> stack`
 
----
-<p align="center"><i>Secure by default. Automated by design. Server down? Watch us bring it back stronger 💥</i></p>
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,githubactions,jenkins,prometheus,grafana,linux,py,go&theme=dark&perline=13" alt="AWS, GCP, Azure, Kubernetes, Docker, Terraform, GitHub Actions, Jenkins, Prometheus, Grafana, Linux, Python, Go" />
+
+![Trivy](https://img.shields.io/badge/Trivy-0D1117?style=flat-square&logo=aqua&logoColor=00FF9C)
+![SonarQube](https://img.shields.io/badge/SonarQube-0D1117?style=flat-square&logo=sonarqubeserver&logoColor=00FF9C)
+![Semgrep](https://img.shields.io/badge/Semgrep-0D1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C)
+![Kyverno](https://img.shields.io/badge/Kyverno-0D1117?style=flat-square&logo=kubernetes&logoColor=00FF9C)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-0D1117?style=flat-square&logo=owasp&logoColor=00FF9C)
+![Argo CD](https://img.shields.io/badge/Argo_CD-0D1117?style=flat-square&logo=argo&logoColor=00FF9C)
+![Helm](https://img.shields.io/badge/Helm-0D1117?style=flat-square&logo=helm&logoColor=00FF9C)
+![MLflow](https://img.shields.io/badge/MLflow-0D1117?style=flat-square&logo=mlflow&logoColor=00FF9C)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-0D1117?style=flat-square&logo=kubernetes&logoColor=00FF9C)
+
+### `> featured`
+
+- [**devsecops-pipeline**](https://github.com/sakshampaliwal/devsecops-pipeline): GitHub Actions, Trivy, Argo CD GitOps to Kubernetes
+- [**Boardgame**](https://github.com/sakshampaliwal/Boardgame): Jenkins CI/CD with SonarQube gates, image scanning, K8s deploys
+
+<sub><code>// secure by default · automated by design</code></sub>
