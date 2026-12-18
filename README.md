@@ -6,10 +6,11 @@
 
 **Building secure platforms, end to end.**
 
-- Security gates in every pipeline: SAST, secrets, IaC and image scanning
-- Hardened Kubernetes on AWS, GCP and Azure
-- MLOps: GPU model training to production
-- Autoscaling that cut cloud spend by **30%**
+- Ship fast without shipping vulnerabilities
+- Run Kubernetes in production across AWS, GCP and Azure
+- Take ML models from GPU training to live inference
+
+**Open to:** Full-time · Remote · Contract · Freelance
 
 **Portfolio:** [sakshampaliwal.github.io](https://sakshampaliwal.github.io/)
 
